@@ -1,7 +1,7 @@
 Hi 😉 My name is Varun!
 ================================================================================================================================
 
-Senior Software Engineer @ &lt;epam&gt;
+Senior Software Engineer @ EPAM Systems
 ------------------------
 
 Software engineer with 4+ years of experience building backend services and cloud solutions in Python and AWS. Product-minded, detail‑oriented, and known for independent work, end‑to‑end ownership, and delivering reliable, production‑ready features.
